@@ -1,4 +1,3 @@
-
 ---
 nome: Giulia Granado
 curso: CD
